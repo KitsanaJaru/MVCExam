@@ -1,0 +1,12 @@
+subject_id,name,credits,teacher,prereq_id,max_capacity,current_enrolled
+05500001,Computer Graphics,3,Assoc. Prof. Natee,,40,40
+05500002,Video Editing,3,Dr. Kanda,05500001,30,22
+05500003,Data Structures,3,Dr. Somchai,,45,15
+90690001,English for Communication,3,Ms. Ariya,,-1,57
+90690002,General Psychology,3,Mr. Preecha,,-1,34
+05500005,Advanced Database,3,Dr. Garcia,,40,19
+05500006,Advanced Math,3,Dr. Brown,,-1,30
+05500007,Intro Physics,3,Dr. Smith,,-1,33
+05500008,Fundamentals of Database,3,Dr. Brown,,30,30
+05500009,Intro Database,3,Dr. Wong,,30,24
+05500010,Fundamentals of Economics,3,Dr. Wong,,30,11

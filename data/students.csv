@@ -1,0 +1,11 @@
+student_id,prefix,first_name,last_name,birthdate,current_school,email
+69000001,นาย,ธนกร,วิริยะ,2004-01-15,ABC High School,thanakorn@example.com
+69000002,นางสาว,มินตรา,จันทร์ดี,2004-07-11,ABC High School,mintra@example.com
+69000003,นาย,ปัณณ์,สิริวงศ์,2004-05-02,XYZ College Prep,pun@example.com
+69000004,นางสาว,อริสา,บุญช่วย,2004-09-30,KLM Academy,arisa@example.com
+69000005,นาย,ภูริ,เดชาภิวัฒน์,2004-12-21,KLM Academy,puri@example.com
+69000006,นาย,เอกราช,บุญช่วย,2004-07-28,DEF Institute,user6_414@example.com
+69000007,นางสาว,ดารา,รัตนากร,2004-06-06,ABC High School,user7_806@example.com
+69000008,นางสาว,เจตน์,บุญช่วย,2004-12-12,LMN School,user8_585@example.com
+69000009,นางสาว,เอกราช,รัตนากร,2004-10-27,XYZ College Prep,user9_133@example.com
+69000010,นาย,ดารา,กุลชาติ,2004-05-12,LMN School,user10_759@example.com
